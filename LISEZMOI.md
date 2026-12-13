@@ -35,7 +35,7 @@ Si le format change beaucoup, mets à jour `width` et `height` de la balise `<im
 ## Réglages rapides
 
 - **Heure de début du compte à rebours** : `js/main.js`, ligne `DEBUT` (par défaut 18/12/2026 à 00:00, heure de Brazzaville).
-- **Message WhatsApp pré-rempli** : dans `index.html`, cherche `wa.me/242061067302?text=` (8 liens). Le texte est encodé pour une URL.
+- **Lien WhatsApp** : dans `index.html`, cherche `chat.whatsapp.com` (8 liens) pour changer le groupe vers lequel mènent les boutons.
 - **Couleurs** : variables dans `css/tokens.css` (`--color-accent` pour le jaune, `--color-paper` pour le fond).
 
 ## Mise en ligne

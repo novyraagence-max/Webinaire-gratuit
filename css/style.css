@@ -242,4 +242,4 @@ footer { padding-block: var(--space-2xl) var(--space-lg); background: var(--colo
 .js .rv.vu { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .js .rv { opacity: 1; transition: none; } }
 
-.btn small, .note, footer a[href^="https://wa.me"], .faq a[href^="https://wa.me"] { white-space: nowrap; }
+.btn small, .note, footer a[href^="https://chat.whatsapp.com"], .faq a[href^="https://chat.whatsapp.com"] { white-space: nowrap; }
